@@ -2,7 +2,7 @@
 
 A beauty studio website concept for a bridal and occasion-focused hair and makeup artist in Austin. The experience is designed to communicate a refined point of view, make the work easy to explore, and help prospective clients take the next step with confidence.
 
-[![VIEW LIVE WEBSITE](https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-24201F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abolghorbani.github.io/beauti-salon/)
+[![VIEW LIVE WEBSITE](https://img.shields.io/badge/VIEW%20LIVE%20WEBSITE-24201F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ghorbani01.github.io/beauti-salon/)
 
 ## Design Rationale
 
